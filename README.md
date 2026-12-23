@@ -99,8 +99,6 @@ flutter test
 
 ## Screenshots
 
-> Add screenshots from your emulator/device run under `docs/screenshots/` before pushing:
-> - `docs/screenshots/home.png` — Home & Special Offers
-> - `docs/screenshots/products.png` — Products Catalog
-> - `docs/screenshots/overview.png` — Product Details & Image Gallery
-> - `docs/screenshots/cart.png` — Carts & Bag
+| Home & Listing | Product Details (Overview) | Products & Sort/Filter |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/home.png" width="240" alt="Home & Product Listing" /> | <img src="docs/screenshots/overview.png" width="240" alt="Product Details Overview" /> | <img src="docs/screenshots/products_filter.png" width="240" alt="Products Sort & Filter" /> |
